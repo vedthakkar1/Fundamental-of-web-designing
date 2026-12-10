@@ -1,0 +1,355 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #333;
+}
+
+
+.navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 9%;
+}
+
+.logo {
+    color: #e23744;
+    font-size: 38px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 16px;
+}
+
+
+.hero {
+    height: 430px;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=90");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 75px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    width: 650px;
+    max-width: 90vw;
+    height: 55px;
+    background: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    color: #555;
+    gap: 20px;
+    text-align: left;
+}
+
+.search-text {
+    border-left: 1px solid #ddd;
+    padding-left: 20px;
+    color: #888;
+}
+
+
+.options {
+    display: flex;
+    gap: 25px;
+    padding: 45px 9%;
+}
+
+.option-card {
+    flex: 1;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.option-card:hover,
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.option-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.option-info {
+    padding: 18px;
+}
+
+.option-info h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.option-info p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+.collections {
+    padding: 30px 9%;
+}
+
+.collections h2,
+.restaurants h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.collections > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.collection-card {
+    height: 260px;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.collection-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.75));
+}
+
+.collection-card h3,
+.collection-card p {
+    position: relative;
+    z-index: 1;
+}
+
+.collection-card h3 {
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.collection-one {
+    background-image: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=85");
+}
+
+.collection-two {
+    background-image: url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=85");
+}
+
+.collection-three {
+    background-image: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85");
+}
+
+.collection-four {
+    background-image: url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85");
+}
+
+
+.restaurants {
+    padding: 45px 9%;
+}
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.restaurant-card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    transition: 0.3s;
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.restaurant-info {
+    padding: 15px;
+}
+
+.restaurant-info h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.restaurant-info p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.restaurant-info span {
+    font-size: 14px;
+    color: #555;
+}
+
+.rating {
+    position: absolute;
+    right: 12px;
+    bottom: 95px;
+    background: #267e3e;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+
+footer {
+    background: #f8f8f8;
+    padding: 45px 9% 20px;
+    margin-top: 30px;
+}
+
+footer h1 {
+    color: #e23744;
+    font-size: 38px;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.footer-links h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links p {
+    color: #777;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.copyright {
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #888;
+    font-size: 13px;
+}
+
+
+@media (max-width: 800px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .options {
+        flex-direction: column;
+        padding: 30px 5%;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .restaurant-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collections,
+    .restaurants {
+        padding: 30px 5%;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    .restaurant-grid,
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-content h2 {
+        font-size: 18px;
+    }
+
+    .footer-links {
+        gap: 30px;
+    }
+}
